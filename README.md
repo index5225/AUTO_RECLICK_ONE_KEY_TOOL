@@ -21,4 +21,7 @@ gcc AutoClick.c -o AutoClick
 
 ```bash
 Double click on AutoClick.exe
+Enter the following in order:
+1. The name of the window you currently wish to operate
+2. The key you want to click repeatedly
 ```
