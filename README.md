@@ -14,7 +14,7 @@ It is recommended to use GCC to facilitate compilation.
 cd (where you download AUTO_RECLICKER.c)
 
 # 3. Compile using GCC
-gcc AutoClick.c -o AutoClick
+gcc AUTO_RECLICKER.c -o AUTO_RECLICKER
 ```
 
 ## How to Use
