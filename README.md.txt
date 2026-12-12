@@ -1,0 +1,24 @@
+# AUTO_RECKICKER
+
+This program allows you to automatically and continuously simulate key presses within a specific window—ideal for single-player games that require repetitive clicking.
+
+## Environmental Requirements
+It is recommended to use GCC to facilitate compilation.
+
+## Installation Method
+
+```bash
+# 1. Download AUTO_RECLICKER.c
+
+# 2. Enter folder
+cd (where you download AUTO_RECLICKER.c)
+
+# 3. Compile using GCC
+gcc AutoClick.c -o AutoClick
+```
+
+## How to Use
+
+```bash
+Double click on AutoClick.exe
+```
